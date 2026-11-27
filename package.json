@@ -2,7 +2,7 @@
   "name": "craftline",
   "version": "0.1.0",
   "private": true,
-  "description": "Workshop app for custom furniture and cabinetry shops. Track clients, jobs, materials, quotes, invoices, time, and expenses in one place.",
+  "description": "Local-first workshop operations app for clients, jobs, materials, quotes, invoices, time, expenses, suppliers, purchase orders, and reports.",
   "scripts": {
     "dev": "next dev -p 4311",
     "build": "next build",

@@ -1,18 +1,20 @@
 # Craftline
 
-Craftline is a workshop app for custom furniture and cabinetry shops. It helps you run day-to-day shop work in one place — from the first client call to the final invoice.
+Craftline is a local-first workshop operations app. It brings the full shop workflow into one place — clients, jobs, materials, quotes, invoices, time, expenses, suppliers, purchase orders, and reports — so you can see what is in progress, what is due, what stock you have, and what money is owed without jumping between spreadsheets.
 
-Use it to:
+The included sample studio is a custom furniture and cabinetry shop, but the same tools work for any made-to-order workshop that runs jobs with materials, labor, and billing.
 
-- Keep a clear list of **clients** and what they ordered
-- Track each **job** through the shop (design, build, finish, delivery)
-- Watch **materials** and stock so you do not run short mid-build
-- Write **quotes**, send **invoices**, and record payments
-- Log **time** on the bench and shop **expenses**
+**What you can do**
+
+- Manage **clients** and their projects
+- Run **jobs** through design, build, finish, and delivery
+- Track **materials**, BOM lines, and stock levels
+- Create **quotes** and **invoices**, then record payments
+- Log shop **time** and **expenses**
 - Order from **suppliers** with purchase orders
-- Check **reports** for open work, money owed, and low stock
+- Review the **dashboard** and **reports** for pipeline, cash, and inventory health
 
-The app opens with sample shop data so you can click around right away. Your changes save in the browser. No account, no server, and no API keys. Sample people and companies are made up.
+Sample data loads on first open so you can explore immediately. Edits save in your browser. No login, server, or API keys required. Sample people and companies are fictional.
 
 ## Stack
 
